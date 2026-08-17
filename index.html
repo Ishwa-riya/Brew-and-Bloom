@@ -1,0 +1,944 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Brew & Bloom - Premium Artisanal Café in Chennai. Freshly brewed coffee, cozy ambience, homemade snacks & desserts. Order on WhatsApp or visit us at Brew Street.">
+    <meta name="keywords" content="Café Chennai, Brew & Bloom, Coffee Shop, Artisanal Coffee, Espresso, Cold Coffee, Desserts, Breakfast, WhatsApp Order Café">
+    <meta name="author" content="Brew & Bloom Café">
+    <title>BREW & BLOOM | Coffee • Conversations • Comfort</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" href="https://img.icons8.com/color/48/coffee-beans.png" type="image/png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ==================== HEADER / NAVBAR ==================== -->
+    <header class="navbar-header" id="header">
+        <div class="nav-container">
+            <a href="#home" class="brand-logo">
+                <span class="logo-icon"><i class="fa-solid fa-mug-hot"></i></span>
+                <div class="brand-text">
+                    <span class="brand-name">BREW & BLOOM</span>
+                    <span class="brand-tagline">ARTISANAL CAFÉ</span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="#menu" class="nav-link">Menu</a></li>
+                    <li class="nav-item"><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li class="nav-item"><a href="#why-us" class="nav-link">Why Us</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Status Badge -->
+                <div class="open-status-badge" id="live-status">
+                    <span class="status-dot green"></span>
+                    <span class="status-text">Open Now</span>
+                </div>
+
+                <a href="#menu" class="btn btn-primary nav-order-btn">
+                    <i class="fa-brands fa-whatsapp"></i> Order Now
+                </a>
+
+                <!-- Mobile Hamburger Toggle -->
+                <button class="hamburger-btn" id="hamburger-toggle" aria-label="Toggle navigation menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero-section" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge reveal-fade">
+                <i class="fa-solid fa-seedling"></i> Artisanal Coffee & Bakery
+            </div>
+            <h1 class="hero-title reveal-up">Where Every Cup <br><span class="highlight-text">Tells a Story</span></h1>
+            <p class="hero-subtitle reveal-up delay-1">
+                Freshly brewed artisanal coffees, handcrafted teas, and homemade gourmet food prepared daily with love and genuine passion.
+            </p>
+            <div class="hero-buttons reveal-up delay-2">
+                <a href="#menu" class="btn btn-primary btn-lg">
+                    <i class="fa-solid fa-utensils"></i> Explore Menu
+                </a>
+                <a href="https://wa.me/919876543210?text=Hi%20Brew%20%26%20Bloom%2C%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-lg">
+                    <i class="fa-brands fa-whatsapp"></i> Order on WhatsApp
+                </a>
+            </div>
+
+            <div class="hero-features-strip reveal-up delay-3">
+                <div class="strip-item">
+                    <i class="fa-solid fa-fire-burner"></i>
+                    <span>Freshly Roasted</span>
+                </div>
+                <div class="strip-divider"></div>
+                <div class="strip-item">
+                    <i class="fa-solid fa-heart"></i>
+                    <span>Made with Love</span>
+                </div>
+                <div class="strip-divider"></div>
+                <div class="strip-item">
+                    <i class="fa-solid fa-wifi"></i>
+                    <span>Cozy Workspace</span>
+                </div>
+            </div>
+        </div>
+
+        <a href="#about" class="scroll-down-indicator" aria-label="Scroll to About section">
+            <i class="fa-solid fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- ==================== ABOUT SECTION ==================== -->
+    <section class="about-section section-padding" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image-wrapper reveal-left">
+                    <div class="image-frame">
+                        <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&q=80&w=800" alt="Barista preparing pour-over artisanal coffee at Brew & Bloom" class="about-img main-img">
+                        <div class="floating-badge">
+                            <span class="badge-number">4.9</span>
+                            <div class="badge-stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="badge-label">500+ Happy Customers</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-content reveal-right">
+                    <div class="section-tag"><i class="fa-solid fa-mug-saucer"></i> OUR STORY</div>
+                    <h2 class="section-title">A Haven for Coffee Lovers & Good Conversations</h2>
+                    <p class="about-text">
+                        Founded in 2021 in the heart of Chennai, <strong>Brew & Bloom</strong> was born from a simple passion: to craft exceptional, ethically sourced coffee paired with freshly baked goods in an atmosphere that feels like home.
+                    </p>
+                    <p class="about-text">
+                        We source 100% Arabica beans directly from sustainable shade-grown estates in South India. Each batch is micro-roasted to perfection, extracting rich aromas, creamy body, and nuanced tasting notes. Whether you're catching up with friends or finding a quiet corner to work, we welcome you with warmth in every cup.
+                    </p>
+
+                    <!-- 3 Feature Points -->
+                    <div class="about-features">
+                        <div class="feature-box">
+                            <div class="feature-icon"><i class="fa-solid fa-coffee-bean"></i></div>
+                            <div class="feature-info">
+                                <h3>Freshly Brewed</h3>
+                                <p>Grinding whole beans right before every single pour.</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-box">
+                            <div class="feature-icon"><i class="fa-solid fa-leaf"></i></div>
+                            <div class="feature-info">
+                                <h3>Quality Ingredients</h3>
+                                <p>Farm-fresh dairy, organic tea leaves & artisanal bread.</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-box">
+                            <div class="feature-icon"><i class="fa-solid fa-couch"></i></div>
+                            <div class="feature-info">
+                                <h3>Cozy Ambience</h3>
+                                <p>Warm aesthetic interior with relaxing acoustics & high-speed Wi-Fi.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== MENU SECTION ==================== -->
+    <section class="menu-section section-padding bg-light" id="menu">
+        <div class="container">
+            <div class="section-header text-center reveal-up">
+                <div class="section-tag"><i class="fa-solid fa-utensils"></i> HANDCRAFTED SELECTION</div>
+                <h2 class="section-title">Explore Our Menu</h2>
+                <p class="section-subtitle">Discover our curated beverages and gourmet comfort food brewed and baked fresh every day.</p>
+            </div>
+
+            <!-- Category Filter Buttons -->
+            <div class="category-filter reveal-up delay-1">
+                <button class="filter-btn active" data-category="all">
+                    <i class="fa-solid fa-border-all"></i> All Items
+                </button>
+                <button class="filter-btn" data-category="coffee">
+                    <i class="fa-solid fa-mug-hot"></i> Coffee
+                </button>
+                <button class="filter-btn" data-category="tea">
+                    <i class="fa-solid fa-glass-water"></i> Tea
+                </button>
+                <button class="filter-btn" data-category="food">
+                    <i class="fa-solid fa-burger"></i> Food
+                </button>
+                <button class="filter-btn" data-category="desserts">
+                    <i class="fa-solid fa-cookie-bite"></i> Desserts
+                </button>
+            </div>
+
+            <!-- Menu Search Bar -->
+            <div class="menu-search-wrapper reveal-up delay-2">
+                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                <input type="text" id="menu-search" placeholder="Search menu items (e.g., Cappuccino, Brownie, Sandwich)..." aria-label="Search menu items">
+            </div>
+
+            <!-- Menu Items Grid -->
+            <div class="menu-grid" id="menu-grid">
+                <!-- COFFEE ITEMS -->
+                <div class="menu-card reveal-up" data-category="coffee">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?auto=format&fit=crop&q=80&w=600" alt="Espresso coffee cup" class="card-img">
+                        <span class="badge-tag">Bestseller</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-header-flex">
+                            <h3 class="item-title">Espresso</h3>
+                            <span class="item-price">₹120</span>
+                        </div>
+                        <p class="item-desc">Rich, intense shot of pure 100% Arabica coffee with golden crema layer.</p>
+                        <button class="btn btn-outline-primary btn-sm order-item-btn" data-name="Espresso" data-price="120">
+                            <i class="fa-brands fa-whatsapp"></i> Order on WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <div class="menu-card reveal-up" data-category="coffee">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1534778101976-62847782c213?auto=format&fit=crop&q=80&w=600" alt="Cappuccino with latte art" class="card-img">
+                        <span class="badge-tag gold">Chef Choice</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-header-flex">
+                            <h3 class="item-title">Cappuccino</h3>
+                            <span class="item-price">₹160</span>
+                        </div>
+                        <p class="item-desc">Equal parts espresso, steamed milk, and velvety thick milk foam with cocoa dusting.</p>
+                        <button class="btn btn-outline-primary btn-sm order-item-btn" data-name="Cappuccino" data-price="160">
+                            <i class="fa-brands fa-whatsapp"></i> Order on WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <div class="menu-card reveal-up" data-category="coffee">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&q=80&w=600" alt="Smooth Cafe Latte" class="card-img">
+                    </div>
+                    <div class="card-body">
+                        <div class="card-header-flex">
+                            <h3 class="item-title">Café Latte</h3>
+                            <span class="item-price">₹170</span>
+                        </div>
+                        <p class="item-desc">Smooth espresso harmoniously blended with generous silky steamed milk.</p>
+                        <button class="btn btn-outline-primary btn-sm order-item-btn" data-name="Café Latte" data-price="170">
+                            <i class="fa-brands fa-whatsapp"></i> Order on WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <div class="menu-card reveal-up" data-category="coffee">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1578314675249-a6910f80cc4e?auto=format&fit=crop&q=80&w=600" alt="Decadent Caffe Mocha" class="card-img">
+                    </div>
+                    <div class="card-body">
+                        <div class="card-header-flex">
+                            <h3 class="item-title">Mocha</h3>
+                            <span class="item-price">₹190</span>
+                        </div>
+                        <p class="item-desc">Rich espresso combined with Belgian dark chocolate ganache and warm milk.</p>
+                        <button class="btn btn-outline-primary btn-sm order-item-btn" data-name="Mocha" data-price="190">
+                            <i class="fa-brands fa-whatsapp"></i> Order on WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <div class="menu-card reveal-up" data-category="coffee">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&q=80&w=600" alt="Refreshing Cold Coffee" class="card-img">
+                        <span class="badge-tag">Popular</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-header-flex">
+                            <h3 class="item-title">Cold Coffee</h3>
+                            <span class="item-price">₹180</span>
+                        </div>
+                        <p class="item-desc">Chilled espresso blended with thick milk, vanilla ice cream, and chocolate drizzle.</p>
+                        <button class="btn btn-outline-primary btn-sm order-item-btn" data-name="Cold Coffee" data-price="180">
+                            <i class="fa-brands fa-whatsapp"></i> Order on WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <!-- TEA ITEMS -->
+                <div class="menu-card reveal-up" data-category="tea">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&q=80&w=600" alt="Authentic Masala Tea" class="card-img">
+                        <span class="badge-tag">Traditional</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-header-flex">
+                            <h3 class="item-title">Masala Tea</h3>
+                            <span class="item-price">₹100</span>
+                        </div>
+                        <p class="item-desc">Aromatic Assam tea simmered with cardamom, ginger, cloves, and fresh milk.</p>
+                        <button class="btn btn-outline-primary btn-sm order-item-btn" data-name="Masala Tea" data-price="100">
+                            <i class="fa-brands fa-whatsapp"></i> Order on WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <div class="menu-card reveal-up" data-category="tea">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1627435601361-ec25f5b1d0e5?auto=format&fit=crop&q=80&w=600" alt="Organic Green Tea" class="card-img">
+                    </div>
+                    <div class="card-body">
+                        <div class="card-header-flex">
+                            <h3 class="item-title">Green Tea</h3>
+                            <span class="item-price">₹120</span>
+                        </div>
+                        <p class="item-desc">Pure organic whole-leaf Darjeeling green tea packed with soothing antioxidants.</p>
+                        <button class="btn btn-outline-primary btn-sm order-item-btn" data-name="Green Tea" data-price="120">
+                            <i class="fa-brands fa-whatsapp"></i> Order on WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <div class="menu-card reveal-up" data-category="tea">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&q=80&w=600" alt="Refreshing Lemon Tea" class="card-img">
+                    </div>
+                    <div class="card-body">
+                        <div class="card-header-flex">
+                            <h3 class="item-title">Lemon Tea</h3>
+                            <span class="item-price">₹110</span>
+                        </div>
+                        <p class="item-desc">Light black tea infused with fresh citrus lemon juice and wild forest honey.</p>
+                        <button class="btn btn-outline-primary btn-sm order-item-btn" data-name="Lemon Tea" data-price="110">
+                            <i class="fa-brands fa-whatsapp"></i> Order on WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <!-- FOOD ITEMS -->
+                <div class="menu-card reveal-up" data-category="food">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&q=80&w=600" alt="Grilled Veg Sandwich" class="card-img">
+                    </div>
+                    <div class="card-body">
+                        <div class="card-header-flex">
+                            <h3 class="item-title">Veg Sandwich</h3>
+                            <span class="item-price">₹180</span>
+                        </div>
+                        <p class="item-desc">Artisanal sourdough grilled with fresh garden veggies, mint chutney & mozzarella.</p>
+                        <button class="btn btn-outline-primary btn-sm order-item-btn" data-name="Veg Sandwich" data-price="180">
+                            <i class="fa-brands fa-whatsapp"></i> Order on WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <div class="menu-card reveal-up" data-category="food">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&q=80&w=600" alt="Paneer Tikka Wrap" class="card-img">
+                        <span class="badge-tag gold">Popular</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-header-flex">
+                            <h3 class="item-title">Paneer Wrap</h3>
+                            <span class="item-price">₹220</span>
+                        </div>
+                        <p class="item-desc">Smoky marinated cottage cheese cubes wrapped in whole wheat tortilla with chipotle mayo.</p>
+                        <button class="btn btn-outline-primary btn-sm order-item-btn" data-name="Paneer Wrap" data-price="220">
+                            <i class="fa-brands fa-whatsapp"></i> Order on WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <div class="menu-card reveal-up" data-category="food">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&q=80&w=600" alt="Crispy French Fries" class="card-img">
+                    </div>
+                    <div class="card-body">
+                        <div class="card-header-flex">
+                            <h3 class="item-title">French Fries</h3>
+                            <span class="item-price">₹150</span>
+                        </div>
+                        <p class="item-desc">Golden crisp double-fried potato sticks lightly seasoned with Himalayan pink salt & paprika.</p>
+                        <button class="btn btn-outline-primary btn-sm order-item-btn" data-name="French Fries" data-price="150">
+                            <i class="fa-brands fa-whatsapp"></i> Order on WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <div class="menu-card reveal-up" data-category="food">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1621996346565-e3d5d6281288?auto=format&fit=crop&q=80&w=600" alt="Creamy Penne Pasta" class="card-img">
+                    </div>
+                    <div class="card-body">
+                        <div class="card-header-flex">
+                            <h3 class="item-title">Pasta</h3>
+                            <span class="item-price">₹250</span>
+                        </div>
+                        <p class="item-desc">Al dente penne in choice of creamy Alfredo or spicy Arrabbiata sauce with garlic bread.</p>
+                        <button class="btn btn-outline-primary btn-sm order-item-btn" data-name="Pasta" data-price="250">
+                            <i class="fa-brands fa-whatsapp"></i> Order on WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <!-- DESSERT ITEMS -->
+                <div class="menu-card reveal-up" data-category="desserts">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&q=80&w=600" alt="Warm Chocolate Brownie" class="card-img">
+                        <span class="badge-tag">House Favorite</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-header-flex">
+                            <h3 class="item-title">Chocolate Brownie</h3>
+                            <span class="item-price">₹160</span>
+                        </div>
+                        <p class="item-desc">Fudgy dark Belgian chocolate brownie served warm with a scoop of vanilla bean ice cream.</p>
+                        <button class="btn btn-outline-primary btn-sm order-item-btn" data-name="Chocolate Brownie" data-price="160">
+                            <i class="fa-brands fa-whatsapp"></i> Order on WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <div class="menu-card reveal-up" data-category="desserts">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&q=80&w=600" alt="Classic New York Cheesecake" class="card-img">
+                        <span class="badge-tag gold">Chef Choice</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-header-flex">
+                            <h3 class="item-title">Cheesecake</h3>
+                            <span class="item-price">₹220</span>
+                        </div>
+                        <p class="item-desc">Silky baked New York style cheesecake with a buttery graham crust & blueberry compote.</p>
+                        <button class="btn btn-outline-primary btn-sm order-item-btn" data-name="Cheesecake" data-price="220">
+                            <i class="fa-brands fa-whatsapp"></i> Order on WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <div class="menu-card reveal-up" data-category="desserts">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&q=80&w=600" alt="Moist Chocolate Truffle Cake" class="card-img">
+                    </div>
+                    <div class="card-body">
+                        <div class="card-header-flex">
+                            <h3 class="item-title">Chocolate Cake</h3>
+                            <span class="item-price">₹180</span>
+                        </div>
+                        <p class="item-desc">Rich triple-layer dark chocolate fudge cake layered with smooth ganache frosting.</p>
+                        <button class="btn btn-outline-primary btn-sm order-item-btn" data-name="Chocolate Cake" data-price="180">
+                            <i class="fa-brands fa-whatsapp"></i> Order on WhatsApp
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SPECIAL OFFER SECTION ==================== -->
+    <section class="special-offer-section">
+        <div class="offer-container">
+            <div class="offer-card reveal-up">
+                <div class="offer-content">
+                    <span class="offer-badge"><i class="fa-solid fa-gift"></i> TODAY'S SPECIAL DEAL</span>
+                    <h2 class="offer-title">Buy 2 Cappuccinos & Get 1 Brownie Free!</h2>
+                    <p class="offer-desc">
+                        Treat yourself and a friend! Order any two regular Cappuccinos today and enjoy our house-made dark chocolate fudgy brownie completely on us.
+                    </p>
+                    <div class="offer-footer">
+                        <a href="https://wa.me/919876543210?text=Hi%20Brew%20%26%20Bloom%2C%20I%20want%20to%20avail%20the%20Special%20Offer%3A%20Buy%202%20Cappuccinos%20%26%20Get%201%20Brownie%20Free!" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-lg">
+                            <i class="fa-solid fa-bolt"></i> Claim Special Offer Now
+                        </a>
+                        <span class="offer-timer"><i class="fa-regular fa-clock"></i> Valid Today Only</span>
+                    </div>
+                </div>
+                <div class="offer-img-box">
+                    <img src="https://images.unsplash.com/photo-1517256064527-09c73fc73e38?auto=format&fit=crop&q=80&w=800" alt="Cappuccino and fresh dessert special offer" class="offer-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== GALLERY SECTION ==================== -->
+    <section class="gallery-section section-padding" id="gallery">
+        <div class="container">
+            <div class="section-header text-center reveal-up">
+                <div class="section-tag"><i class="fa-solid fa-camera"></i> CAPTURED MOMENTS</div>
+                <h2 class="section-title">Our Café Gallery</h2>
+                <p class="section-subtitle">Take a glimpse inside Brew & Bloom — where great coffee meets unforgettable memories.</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item reveal-scale">
+                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&q=80&w=600" alt="Freshly poured espresso coffee" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <span class="gallery-category">Artisanal Beverage</span>
+                            <h3 class="gallery-title">Pour-Over Precision</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item reveal-scale delay-1">
+                    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&q=80&w=600" alt="Cozy warm aesthetic cafe interior" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <span class="gallery-category">Ambience</span>
+                            <h3 class="gallery-title">Warm Interior</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item reveal-scale delay-2">
+                    <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&q=80&w=600" alt="Gourmet dessert platter" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <span class="gallery-category">Bakery</span>
+                            <h3 class="gallery-title">Fresh Pastries</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item reveal-scale">
+                    <img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&fit=crop&q=80&w=600" alt="Avocado toast gourmet food dish" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <span class="gallery-category">Gourmet Food</span>
+                            <h3 class="gallery-title">Artisan Breakfast</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item reveal-scale delay-1">
+                    <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&q=80&w=600" alt="Customers enjoying coffee and laughter at cafe" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <span class="gallery-category">Community</span>
+                            <h3 class="gallery-title">Conversations & Smiles</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item reveal-scale delay-2">
+                    <img src="https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&fit=crop&q=80&w=600" alt="Expert barista crafting latte art" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <span class="gallery-category">Craftsmanship</span>
+                            <h3 class="gallery-title">Master Baristas</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== WHY CHOOSE US SECTION ==================== -->
+    <section class="why-us-section section-padding bg-light" id="why-us">
+        <div class="container">
+            <div class="section-header text-center reveal-up">
+                <div class="section-tag"><i class="fa-solid fa-award"></i> THE BREW & BLOOM DIFFERENCE</div>
+                <h2 class="section-title">Why Choose Us</h2>
+                <p class="section-subtitle">We go the extra mile to make every visit memorable and every sip extraordinary.</p>
+            </div>
+
+            <div class="why-grid">
+                <div class="why-card reveal-up">
+                    <div class="why-icon-box">
+                        <i class="fa-solid fa-apple-whole"></i>
+                    </div>
+                    <h3 class="why-title">Fresh Ingredients</h3>
+                    <p class="why-desc">We partner exclusively with local farms to bring you organic produce, fresh dairy, and pure single-origin beans.</p>
+                </div>
+
+                <div class="why-card reveal-up delay-1">
+                    <div class="why-icon-box">
+                        <i class="fa-solid fa-user-ninja"></i>
+                    </div>
+                    <h3 class="why-title">Expert Baristas</h3>
+                    <p class="why-desc">Our certified baristas possess years of passion in bean calibration, water chemistry, and latte artistry.</p>
+                </div>
+
+                <div class="why-card reveal-up delay-2">
+                    <div class="why-icon-box">
+                        <i class="fa-solid fa-couch"></i>
+                    </div>
+                    <h3 class="why-title">Cozy Atmosphere</h3>
+                    <p class="why-desc">Designed with soothing warm lighting, comfortable seating, gentle acoustic music, and vibrant green foliage.</p>
+                </div>
+
+                <div class="why-card reveal-up delay-3">
+                    <div class="why-icon-box">
+                        <i class="fa-solid fa-wifi"></i>
+                    </div>
+                    <h3 class="why-title">Free High-Speed Wi-Fi</h3>
+                    <p class="why-desc">Equipped with ultra-fast gigabit Wi-Fi and power outlets at every desk for seamless remote work or study.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== TESTIMONIALS SECTION ==================== -->
+    <section class="testimonials-section section-padding">
+        <div class="container">
+            <div class="section-header text-center reveal-up">
+                <div class="section-tag"><i class="fa-solid fa-quote-left"></i> CUSTOMER LOVE</div>
+                <h2 class="section-title">What Our Guests Say</h2>
+                <p class="section-subtitle">Real experiences shared by our wonderful coffee community.</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card reveal-up">
+                    <div class="stars-rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Brew & Bloom is easily my favorite café in Chennai! Their Cappuccino is velvety smooth and the Chocolate Brownie is absolutely out of this world. The vibe here makes remote working so peaceful!"
+                    </p>
+                    <div class="user-profile">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=150" alt="Priya Sharma review" class="user-avatar">
+                        <div class="user-info">
+                            <h4 class="user-name">Priya Sharma</h4>
+                            <span class="user-role">UI/UX Designer</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card reveal-up delay-1">
+                    <div class="stars-rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "The Paneer Wrap and Cold Coffee combo is unmatched! Fast service, super polite staff, and ordering directly on WhatsApp for takeaway makes my morning commute so convenient."
+                    </p>
+                    <div class="user-profile">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=150" alt="Arjun Mehta review" class="user-avatar">
+                        <div class="user-info">
+                            <h4 class="user-name">Arjun Mehta</h4>
+                            <span class="user-role">Software Engineer</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card reveal-up delay-2">
+                    <div class="stars-rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "As a tea lover, finding authentic Masala Tea made with real freshly ground spices is rare. Brew & Bloom nailed it! The aesthetic decor is also perfect for photos."
+                    </p>
+                    <div class="user-profile">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=150" alt="Ananya Verma review" class="user-avatar">
+                        <div class="user-info">
+                            <h4 class="user-name">Ananya Verma</h4>
+                            <span class="user-role">Content Creator</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== LOCATION & HOURS SECTION ==================== -->
+    <section class="location-section section-padding bg-light" id="location">
+        <div class="container">
+            <div class="section-header text-center reveal-up">
+                <div class="section-tag"><i class="fa-solid fa-location-dot"></i> VISIT OUR SANCTUARY</div>
+                <h2 class="section-title">Location & Opening Hours</h2>
+                <p class="section-subtitle">Drop by for a warm cup or order ahead for instant pickup.</p>
+            </div>
+
+            <div class="location-grid">
+                <!-- Location Info & Operating Hours -->
+                <div class="location-info-card reveal-left">
+                    <div class="info-block">
+                        <div class="info-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+                        <div>
+                            <h3>Our Address</h3>
+                            <p class="address-text">24 Brew Street, Anna Nagar, Chennai, Tamil Nadu - 600040</p>
+                        </div>
+                    </div>
+
+                    <div class="info-block">
+                        <div class="info-icon"><i class="fa-regular fa-clock"></i></div>
+                        <div>
+                            <h3>Opening Hours</h3>
+                            <ul class="hours-list">
+                                <li>
+                                    <span>Monday – Friday:</span>
+                                    <strong>8:00 AM – 10:00 PM</strong>
+                                </li>
+                                <li>
+                                    <span>Saturday – Sunday:</span>
+                                    <strong>9:00 AM – 11:00 PM</strong>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="info-block">
+                        <div class="info-icon"><i class="fa-solid fa-person-walking-luggage"></i></div>
+                        <div>
+                            <h3>Services Available</h3>
+                            <div class="services-tags">
+                                <span class="service-tag"><i class="fa-solid fa-check"></i> Dine-in</span>
+                                <span class="service-tag"><i class="fa-solid fa-check"></i> Takeaway</span>
+                                <span class="service-tag"><i class="fa-solid fa-check"></i> WhatsApp Order</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="https://maps.google.com/?q=24+Brew+Street+Chennai" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">
+                        <i class="fa-solid fa-diamond-turn-right"></i> Get Directions on Google Maps
+                    </a>
+                </div>
+
+                <!-- Google Maps Embed Container -->
+                <div class="map-wrapper reveal-right">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3886.002447953284!2d80.20816827507807!3d13.086431987239276!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a52642407555555%3A0x8e878e1c6b5e5a0!2sAnna%20Nagar%2C%20Chennai%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Brew & Bloom Café Location Map">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section class="contact-section section-padding" id="contact">
+        <div class="container">
+            <div class="section-header text-center reveal-up">
+                <div class="section-tag"><i class="fa-solid fa-envelope"></i> GET IN TOUCH</div>
+                <h2 class="section-title">Contact Us</h2>
+                <p class="section-subtitle">Have questions, feedback, or table booking requests? We'd love to hear from you.</p>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Contact Channels -->
+                <div class="contact-cards-col reveal-left">
+                    <a href="tel:+919876543210" class="contact-method-card">
+                        <div class="method-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div class="method-details">
+                            <span class="method-label">Phone Support</span>
+                            <span class="method-value">+91 98765 43210</span>
+                        </div>
+                    </a>
+
+                    <a href="mailto:hello@brewandbloom.com" class="contact-method-card">
+                        <div class="method-icon"><i class="fa-solid fa-paper-plane"></i></div>
+                        <div class="method-details">
+                            <span class="method-label">Email Us</span>
+                            <span class="method-value">hello@brewandbloom.com</span>
+                        </div>
+                    </a>
+
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="contact-method-card">
+                        <div class="method-icon insta"><i class="fa-brands fa-instagram"></i></div>
+                        <div class="method-details">
+                            <span class="method-label">Instagram</span>
+                            <span class="method-value">@brewandbloom_cafe</span>
+                        </div>
+                    </a>
+
+                    <a href="https://wa.me/919876543210?text=Hi%20Brew%20%26%20Bloom%2C%20I%20have%20an%20inquiry." target="_blank" rel="noopener noreferrer" class="contact-method-card wa">
+                        <div class="method-icon wa"><i class="fa-brands fa-whatsapp"></i></div>
+                        <div class="method-details">
+                            <span class="method-label">Direct WhatsApp</span>
+                            <span class="method-value">+91 98765 43210</span>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper reveal-right">
+                    <form id="contact-form" class="contact-form" novalidate>
+                        <h3 class="form-title">Send Us a Message</h3>
+
+                        <div class="form-group">
+                            <label for="user-name">Your Full Name *</label>
+                            <div class="input-with-icon">
+                                <i class="fa-regular fa-user"></i>
+                                <input type="text" id="user-name" name="name" placeholder="John Doe" required>
+                            </div>
+                            <span class="error-msg" id="name-error">Please enter your full name.</span>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="user-email">Email Address *</label>
+                                <div class="input-with-icon">
+                                    <i class="fa-regular fa-envelope"></i>
+                                    <input type="email" id="user-email" name="email" placeholder="john@example.com" required>
+                                </div>
+                                <span class="error-msg" id="email-error">Please enter a valid email address.</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="user-phone">Phone Number *</label>
+                                <div class="input-with-icon">
+                                    <i class="fa-solid fa-phone"></i>
+                                    <input type="tel" id="user-phone" name="phone" placeholder="+91 9876543210" required>
+                                </div>
+                                <span class="error-msg" id="phone-error">Please enter your phone number.</span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="user-message">Your Message *</label>
+                            <textarea id="user-message" name="message" rows="4" placeholder="Tell us how we can help or drop a message..." required></textarea>
+                            <span class="error-msg" id="message-error">Please write your message.</span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block btn-lg">
+                            <i class="fa-solid fa-paper-plane"></i> Send Message
+                        </button>
+
+                        <div class="form-status-alert" id="form-alert"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FLOATING WHATSAPP BUTTON ==================== -->
+    <a href="https://wa.me/919876543210?text=Hi%20Brew%20%26%20Bloom%2C%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener noreferrer" class="floating-wa-btn" aria-label="Order on WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span class="wa-tooltip">Order on WhatsApp</span>
+    </a>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="site-footer">
+        <div class="footer-top section-padding">
+            <div class="container">
+                <div class="footer-grid">
+                    <!-- Column 1: Brand Info -->
+                    <div class="footer-col brand-col">
+                        <a href="#home" class="brand-logo footer-logo">
+                            <span class="logo-icon"><i class="fa-solid fa-mug-hot"></i></span>
+                            <div class="brand-text">
+                                <span class="brand-name">BREW & BLOOM</span>
+                                <span class="brand-tagline">ARTISANAL CAFÉ</span>
+                            </div>
+                        </a>
+                        <p class="footer-about-text">
+                            Crafting unforgettable coffee experiences with sustainable Arabica beans, artisanal baked goods, and genuine warmth in Chennai.
+                        </p>
+                        <div class="footer-socials">
+                            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                            <a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Column 2: Quick Links -->
+                    <div class="footer-col">
+                        <h4 class="footer-heading">Quick Links</h4>
+                        <ul class="footer-links">
+                            <li><a href="#home"><i class="fa-solid fa-chevron-right"></i> Home</a></li>
+                            <li><a href="#about"><i class="fa-solid fa-chevron-right"></i> Our Story</a></li>
+                            <li><a href="#menu"><i class="fa-solid fa-chevron-right"></i> Café Menu</a></li>
+                            <li><a href="#gallery"><i class="fa-solid fa-chevron-right"></i> Photo Gallery</a></li>
+                            <li><a href="#why-us"><i class="fa-solid fa-chevron-right"></i> Why Choose Us</a></li>
+                            <li><a href="#contact"><i class="fa-solid fa-chevron-right"></i> Contact Us</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 3: Hours -->
+                    <div class="footer-col">
+                        <h4 class="footer-heading">Operating Hours</h4>
+                        <ul class="footer-hours-info">
+                            <li>
+                                <span class="day-name">Mon - Fri:</span>
+                                <span class="day-time">8:00 AM - 10:00 PM</span>
+                            </li>
+                            <li>
+                                <span class="day-name">Sat - Sun:</span>
+                                <span class="day-time">9:00 AM - 11:00 PM</span>
+                            </li>
+                            <li class="kitchen-note">
+                                <i class="fa-solid fa-circle-info"></i> Kitchen closes 30 mins before closing.
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 4: Contact Info -->
+                    <div class="footer-col">
+                        <h4 class="footer-heading">Visit Us</h4>
+                        <p class="footer-contact-item">
+                            <i class="fa-solid fa-location-dot"></i> 24 Brew Street, Anna Nagar, Chennai, TN
+                        </p>
+                        <p class="footer-contact-item">
+                            <i class="fa-solid fa-phone"></i> +91 98765 43210
+                        </p>
+                        <p class="footer-contact-item">
+                            <i class="fa-solid fa-envelope"></i> hello@brewandbloom.com
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-flex">
+                    <p>&copy; 2026 <strong>BREW & BLOOM</strong>. All rights reserved. Crafted with <i class="fa-solid fa-heart heart-icon"></i> for coffee lovers.</p>
+                    <div class="footer-policy-links">
+                        <a href="#">Privacy Policy</a>
+                        <span>•</span>
+                        <a href="#">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
